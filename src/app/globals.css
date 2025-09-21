@@ -24,3 +24,15 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.sasha_background {
+  background-image: url("./assets/Subject.png");
+  background-size: cover;
+  background-position: center;
+  height: 100vw;
+  width: 100vw;
+}
+
+.fadeout {
+  animation: fadeout 1s ease-in-out forwards;
+}
